@@ -1,34 +1,42 @@
-name: Deploy Portfolio
+name: Deploy site to hosting via FTP
 
 on:
   push:
-    branches: [ main ]
+    branches:
+      - main
   workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: kosibound-production
+  cancel-in-progress: false
 
 jobs:
   deploy:
+    name: Deploy to public_html
     runs-on: ubuntu-latest
+
     steps:
-      - name: Checkout repository
+      - name: Check out repository
         uses: actions/checkout@v4
 
-      - name: Upload Portfolio via FTP
+      - name: Upload files via FTP
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5
         with:
-          server: ${{ secrets.FTP_HOST }}
+          server: ${{ secrets.FTP_SERVER }}
           username: ${{ secrets.FTP_USERNAME }}
           password: ${{ secrets.FTP_PASSWORD }}
-          server-dir: ${{ secrets.FTP_DIR }}
+          port: ${{ secrets.FTP_PORT || '21' }}
           protocol: ftp
-          port: 21
-          dangerous-clean-slate: false
+          local-dir: ./
+          server-dir: ./public_html/
           exclude: |
-            .git*
-            .github*
-            node_modules
+            **/.git*
+            **/.github/*
+            **/node_modules/*
             README.md
             CONTENT.md
             ftp-config.example.json
-            wireframe
-            .gitignore
-          # preserve-timestamp: true
+            wireframe/**
