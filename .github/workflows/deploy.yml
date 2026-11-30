@@ -1,9 +1,13 @@
 name: Deploy site to hosting via FTP
 
+# Runs on every push to main, and can also be triggered manually
+# (Actions tab → Deploy site → Run workflow).
+# Required repository secrets: FTP_SERVER, FTP_USERNAME, FTP_PASSWORD
+# (optional: FTP_PORT). Full setup steps: README.md §4.
+
 on:
   push:
-    branches:
-      - main
+    branches: [main]
   workflow_dispatch:
 
 permissions:
@@ -28,10 +32,13 @@ jobs:
           server: ${{ secrets.FTP_SERVER }}
           username: ${{ secrets.FTP_USERNAME }}
           password: ${{ secrets.FTP_PASSWORD }}
-          port: 21
+          port: ${{ secrets.FTP_PORT || '21' }}
           protocol: ftps
-          passive: true
           local-dir: ./
+          # No server-dir: the FTP account's home folder must already be
+          # public_html. In cPanel → FTP Accounts, create the account with
+          # Directory = "public_html" so the login lands there directly.
+          # If your host blocks explicit FTPS, change protocol above to: ftp
           exclude: |
             **/.git*
             **/.github/*
