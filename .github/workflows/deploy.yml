@@ -1,29 +1,27 @@
-name: Deploy site to hosting via FTP
+name: Deploy Portfolio
 
-# Runs automatically on every push to main.
-# Requires the repository secrets listed in README.md (section "Deploy option A").
 on:
   push:
-    branches: [main]
+    branches: [ main ]
   workflow_dispatch:
 
 jobs:
   deploy:
     runs-on: ubuntu-latest
     steps:
-      - name: Check out repository
+      - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Upload public files over FTP
+      - name: Upload Portfolio via FTP
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5
         with:
-          server: ${{ secrets.FTP_SERVER }}
+          server: ${{ secrets.FTP_HOST }}
           username: ${{ secrets.FTP_USERNAME }}
           password: ${{ secrets.FTP_PASSWORD }}
-          port: ${{ secrets.FTP_PORT || 21 }}
+          server-dir: ${{ secrets.FTP_DIR }}
           protocol: ftp
-          local-dir: ./
-          server-dir: /public_html/
+          port: 21
+          dangerous-clean-slate: false
           exclude: |
             .git*
             .github*
@@ -33,3 +31,4 @@ jobs:
             ftp-config.example.json
             wireframe
             .gitignore
+          # preserve-timestamp: true
