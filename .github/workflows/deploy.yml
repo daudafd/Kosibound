@@ -30,8 +30,8 @@ jobs:
           password: ${{ secrets.FTP_PASSWORD }}
           port: ${{ secrets.FTP_PORT || '21' }}
           protocol: ftp
+          passive: true
           local-dir: ./
-          server-dir: ./public_html/
           exclude: |
             **/.git*
             **/.github/*
