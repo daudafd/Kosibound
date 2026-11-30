@@ -1,0 +1,17 @@
+{
+  "name": "kosibound-live",
+  "host": "YOUR_FTP_HOST_OR_IP",
+  "port": 21,
+  "secure": false,
+  "username": "YOUR_FTP_USERNAME",
+  "password": "YOUR_FTP_PASSWORD",
+  "path": "/public_html/",
+  "watch": [
+    "index.html",
+    "about.html",
+    "services.html",
+    "work.html",
+    "contact.html",
+    "assets/"
+  ]
+}

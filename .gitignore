@@ -1,0 +1,15 @@
+# Local secrets — NEVER commit real FTP credentials
+ftp-config.json
+.env
+.env.*
+
+# Preview cache (artifact screenshots)
+.preview/
+
+# Editor / OS noise
+.DS_Store
+Thumbs.db
+*.log
+
+# Dependencies (no build step required; kept for future local tooling)
+node_modules/

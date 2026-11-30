@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — KOSIBOUND | Start a Project or Ask a Question</title>
+  <meta name="description" content="Contact KOSIBOUND for websites, web and mobile applications, IT consulting, cloud and DevOps, or digital marketing. Typical reply within one working day.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230E1B2A'/%3E%3Ccircle cx='31' cy='32' r='13' fill='none' stroke='%23F2A33C' stroke-width='6'/%3E%3Cpath d='M31 19v26M31 32l10-11M31 32l11 11' stroke='%23FFFFFF' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="index.html" aria-label="KOSIBOUND home"><svg viewBox="0 0 264 48" role="img" aria-label="KOSIBOUND"><circle cx="23" cy="24" r="14" fill="none" stroke="#1657C4" stroke-width="6.5"/><path d="M23 9v30" stroke="#0E1B2A" stroke-width="6.5" stroke-linecap="round"/><path d="M23 24l11-13" stroke="#0E1B2A" stroke-width="6.5" stroke-linecap="round"/><path d="M23 24l12 14" stroke="#0E1B2A" stroke-width="6.5" stroke-linecap="round"/><text x="50" y="31" font-family="'Space Grotesk','Arial Black',Arial,sans-serif" font-weight="700" font-size="23" letter-spacing="2.5" fill="#0E1B2A">KOSIBOUND</text></svg></a>
+    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="work.html">Work</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+        <li><a href="contact.html" class="btn btn-primary">Start a project</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="page-hero">
+    <div class="container">
+      <div class="breadcrumb"><a href="index.html">Home</a> / Contact</div>
+      <span class="kicker">Contact</span>
+      <h1>Tell us what you are trying to achieve.</h1>
+      <p>Share the goal, not necessarily the technical solution. We will reply within one working day with questions, a realistic scope, and next steps — no obligation attached.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container contact-grid">
+
+      <form class="form-card reveal" id="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+        <h2 style="font-size:1.3rem;margin-bottom:22px;">Project enquiry</h2>
+        <div class="form-row">
+          <div class="field">
+            <label for="name">Full name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required>
+          </div>
+          <div class="field">
+            <label for="email">Email address</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="field">
+            <label for="service">Service needed</label>
+            <select id="service" name="service">
+              <option value="website">Website design &amp; development</option>
+              <option value="webapp">Web application</option>
+              <option value="mobile">Mobile application</option>
+              <option value="analysis">Business analysis / IT consulting</option>
+              <option value="cloud">Cloud, DevOps &amp; infrastructure</option>
+              <option value="marketing">Digital marketing &amp; SEO</option>
+              <option value="other">Something else</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="budget">Approximate budget</label>
+            <select id="budget" name="budget">
+              <option value="small">Under $1,000</option>
+              <option value="medium">$1,000 – $5,000</option>
+              <option value="large">$5,000+</option>
+              <option value="unknown">Not sure yet — advise me</option>
+            </select>
+          </div>
+        </div>
+        <div class="field">
+          <label for="message">Project details</label>
+          <textarea id="message" name="message" placeholder="What are you building or fixing? Who is it for? Any current systems or deadlines to know about?" required></textarea>
+        </div>
+        <input type="hidden" name="_subject" value="New KOSIBOUND enquiry from the website">
+        <button type="submit" class="btn btn-primary">Send enquiry</button>
+        <p class="form-note">This form currently uses a placeholder endpoint. See README.md → “Contact form setup” to connect Formspree, EmailJS, or a cPanel PHP mailer. Your message will not send until that step is done.</p>
+        <div class="form-status" id="form-status" role="status"></div>
+      </form>
+
+      <aside class="contact-side reveal">
+        <div class="info-card">
+          <h3>Reach us directly</h3>
+          <div class="info-line">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5l8.5 6 8.5-6"/></svg>
+            <div><strong>Email</strong><span><a href="mailto:dfemid@gmail.com">dfemid@gmail.com</a></span></div>
+          </div>
+          <div class="info-line">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
+            <div><strong>Phone / WhatsApp</strong><span><a href="tel:+2347064203959">+234 706 420 3959</a></span></div>
+          </div>
+          <div class="info-line">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 19c-3 1.5-3-2.5-5-3m10 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6A4.6 4.6 0 0 0 14.6 5.6 4.2 4.2 0 0 0 14.5 3S13.4 2.7 11.9 3.7c-1.4-.8-3.4-.8-4.8 0C5.6 2.7 4.5 3 4.5 3a4.2 4.2 0 0 0-.1 2.6A4.6 4.6 0 0 0 3 8.5c0 4.6 2.7 5.7 5.5 6-.6.6-.5 1.2-.5 2V21"/></svg>
+            <div><strong>GitHub</strong><span><a href="https://github.com/daudafd" target="_blank" rel="noopener">github.com/daudafd</a></span></div>
+          </div>
+          <div class="info-line">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7.2v.1M12 17v-4a2 2 0 0 1 4 0v4"/></svg>
+            <div><strong>LinkedIn</strong><span><a href="https://www.linkedin.com/in/femi-dauda-971534b5/" target="_blank" rel="noopener">Femi Dauda</a></span></div>
+          </div>
+        </div>
+
+        <div class="info-card">
+          <h3>What happens next</h3>
+          <div class="info-line">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            <div><strong>1. Reply within one working day</strong><span>We acknowledge your message and ask any clarifying questions.</span></div>
+          </div>
+          <div class="info-line">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V5m0 14h16M8 15v-4m4 4V8m4 7v-6"/></svg>
+            <div><strong>2. Discovery call or brief</strong><span>A short conversation (or written exchange) to understand users, budget, and timeline.</span></div>
+          </div>
+          <div class="info-line">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3.5h8l4 4V20.5H6z"/><path d="M14 3.5V8h4M9 12h6M9 15h4"/></svg>
+            <div><strong>3. Written scope and proposal</strong><span>Deliverables, timeline, and price in writing before any work begins.</span></div>
+          </div>
+          <div class="info-line">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>
+            <div><strong>4. Kickoff on your approval</strong><span>Development starts with a clear handoff point and regular review check-ins.</span></div>
+          </div>
+        </div>
+      </aside>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <svg class="footer-mark" viewBox="0 0 264 48" role="img" aria-label="KOSIBOUND"><circle cx="23" cy="24" r="14" fill="none" stroke="#F2A33C" stroke-width="6.5"/><path d="M23 9v30" stroke="#FFFFFF" stroke-width="6.5" stroke-linecap="round"/><path d="M23 24l11-13" stroke="#FFFFFF" stroke-width="6.5" stroke-linecap="round"/><path d="M23 24l12 14" stroke="#FFFFFF" stroke-width="6.5" stroke-linecap="round"/><text x="50" y="31" font-family="'Space Grotesk','Arial Black',Arial,sans-serif" font-weight="700" font-size="23" letter-spacing="2.5" fill="#FFFFFF">KOSIBOUND</text></svg>
+        <p>An IT consultancy and digital studio focused on websites, applications, cloud systems, and growth marketing for growing businesses.</p>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="services.html#websites">Websites</a></li>
+          <li><a href="services.html#webapps">Web applications</a></li>
+          <li><a href="services.html#mobile">Mobile apps</a></li>
+          <li><a href="services.html#analysis">IT consulting</a></li>
+          <li><a href="services.html#cloud">Cloud &amp; DevOps</a></li>
+          <li><a href="services.html#marketing">Digital marketing</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="work.html">Work</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:dfemid@gmail.com">dfemid@gmail.com</a></li>
+          <li><a href="tel:+2347064203959">+234 706 420 3959</a></li>
+          <li><a href="https://github.com/daudafd" target="_blank" rel="noopener">GitHub — daudafd</a></li>
+          <li><a href="https://www.linkedin.com/in/femi-dauda-971534b5/" target="_blank" rel="noopener">LinkedIn — Femi Dauda</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year>2026</span> KOSIBOUND Information Technology. All rights reserved.</span>
+      <span>Built static-first — deployable to any standard web hosting via FTP.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>

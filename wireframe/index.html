@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KOSIBOUND — Wireframe Mockup (Structure Draft)</title>
+<style>
+  :root {
+    --ink:#3a424c; --line:#b8c0c9; --block:#cdd5dd; --block-2:#aeb9c4; --bg:#eef1f4; --paper:#fff;
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family: Arial, Helvetica, sans-serif; background:var(--bg); color:var(--ink); padding:40px 5%; }
+  header.wf-head { max-width:1200px; margin:0 auto 30px; }
+  header.wf-head h1 { font-size:1.6rem; margin-bottom:8px; }
+  header.wf-head p { color:#5b6672; font-size:.95rem; max-width:720px; }
+  .legend { display:flex; gap:22px; margin-top:16px; font-size:.82rem; flex-wrap:wrap; }
+  .legend span { display:flex; align-items:center; gap:8px; }
+  .swatch { width:14px; height:14px; border:1px solid var(--line); display:inline-block; }
+  .swatch.s1 { background:var(--block); } .swatch.s2 { background:var(--block-2); } .swatch.s3 { background:var(--paper); }
+  .wf-grid { max-width:1200px; margin:0 auto; display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:28px; }
+  .wf-page { background:var(--paper); border:1px solid var(--line); border-radius:12px; padding:18px; text-decoration:none; color:var(--ink); transition:box-shadow .15s ease, transform .15s ease; }
+  .wf-page:hover { box-shadow:0 10px 24px rgba(58,66,76,.16); transform:translateY(-3px); }
+  .wf-page h2 { font-size:1.02rem; margin-bottom:4px; }
+  .wf-page .url { font-size:.78rem; color:#5b6672; margin-bottom:14px; font-family:monospace; }
+  .wf-page .open { font-size:.82rem; color:#1d4f91; font-weight:bold; }
+  /* schematic blocks */
+  .mock { border:1px solid var(--line); border-radius:8px; overflow:hidden; background:#f7f9fa; }
+  .m-nav { height:22px; background:var(--block-2); display:flex; align-items:center; padding:0 10px; gap:6px; }
+  .m-nav i { height:6px; background:#8e99a5; border-radius:3px; }
+  .m-hero { padding:12px; }
+  .m-row { display:flex; gap:8px; }
+  .block { background:var(--block); border-radius:5px; }
+  .block.dark { background:var(--block-2); }
+  .m-hero .block { height:44px; margin-bottom:8px; }
+  .m-hero .block.short { height:14px; width:70%; }
+  .m-band { height:26px; background:var(--block-2); margin:8px 0; }
+  .m-cards { display:grid; grid-template-columns:repeat(3,1fr); gap:6px; padding:8px; }
+  .m-cards.two { grid-template-columns:repeat(2,1fr); }
+  .m-cards .block { height:42px; }
+  .m-steps { display:grid; grid-template-columns:repeat(4,1fr); gap:6px; padding:8px; }
+  .m-steps .block { height:34px; }
+  .m-split { display:grid; grid-template-columns:1fr 1fr; gap:8px; padding:8px; }
+  .m-split .block { height:88px; }
+  .m-list { padding:8px; display:grid; gap:6px; }
+  .m-list .block { height:22px; }
+  .m-foot { height:30px; background:var(--block-2); margin-top:8px; }
+  .note { max-width:1200px; margin:34px auto 0; font-size:.85rem; color:#5b6672; }
+  .note a { color:#1d4f91; }
+</style>
+</head>
+<body>
+
+<header class="wf-head">
+  <h1>KOSIBOUND — Wireframe Mockup v1</h1>
+  <p>Structure and layout draft only: boxes show where content, navigation, and actions live. The visual design, colours, and full written copy live in the prototype pages linked from each card.</p>
+  <div class="legend">
+    <span><i class="swatch s3"></i> Page / white space</span>
+    <span><i class="swatch s1"></i> Content block</span>
+    <span><i class="swatch s2"></i> Header, dark band, footer, emphasis</span>
+  </div>
+</header>
+
+<div class="wf-grid">
+
+  <!-- HOME -->
+  <a class="wf-page" href="../index.html">
+    <h2>1. Home</h2>
+    <div class="url">index.html</div>
+    <div class="mock">
+      <div class="m-nav"><i style="width:40px"></i><i style="width:26px"></i><i style="width:26px"></i><i style="width:26px"></i><i style="width:26px"></i><i style="width:52px;background:#8e99a5"></i></div>
+      <div class="m-hero">
+        <div class="block"></div>
+        <div class="block short"></div>
+        <div class="block short" style="width:45%"></div>
+      </div>
+      <div class="m-band"></div>
+      <div class="m-cards">
+        <div class="block"></div><div class="block"></div><div class="block"></div>
+        <div class="block"></div><div class="block"></div><div class="block"></div>
+      </div>
+      <div class="m-cards two">
+        <div class="block" style="height:34px"></div><div class="block" style="height:34px"></div>
+        <div class="block" style="height:34px"></div><div class="block" style="height:34px"></div>
+      </div>
+      <div class="m-steps"><div class="block"></div><div class="block"></div><div class="block"></div><div class="block"></div></div>
+      <div class="m-cards">
+        <div class="block" style="height:56px"></div><div class="block" style="height:56px"></div><div class="block" style="height:56px"></div>
+      </div>
+      <div class="m-cards two"><div class="block" style="height:48px"></div><div class="block" style="height:48px"></div></div>
+      <div class="m-band"></div>
+      <div class="m-foot"></div>
+    </div>
+    <p class="open">Open prototype →</p>
+  </a>
+
+  <!-- ABOUT -->
+  <a class="wf-page" href="../about.html">
+    <h2>2. About</h2>
+    <div class="url">about.html</div>
+    <div class="mock">
+      <div class="m-nav"><i style="width:40px"></i><i style="width:26px"></i><i style="width:26px"></i><i style="width:26px"></i><i style="width:26px"></i><i style="width:52px"></i></div>
+      <div class="m-hero"><div class="block" style="height:34px"></div><div class="block short"></div></div>
+      <div class="m-split">
+        <div class="block dark"></div>
+        <div>
+          <div class="block" style="height:12px;margin-bottom:6px"></div>
+          <div class="block" style="height:10px;margin-bottom:4px"></div>
+          <div class="block" style="height:10px;margin-bottom:4px"></div>
+          <div class="block" style="height:10px;margin-bottom:4px"></div>
+          <div class="block" style="height:10px"></div>
+        </div>
+      </div>
+      <div class="m-list">
+        <div class="block"></div><div class="block"></div><div class="block"></div>
+      </div>
+      <div class="m-cards three">
+        <div class="block" style="height:44px"></div><div class="block" style="height:44px"></div><div class="block" style="height:44px"></div>
+      </div>
+      <div class="m-band"></div>
+      <div class="m-foot"></div>
+    </div>
+    <p class="open">Open prototype →</p>
+  </a>
+
+  <!-- SERVICES -->
+  <a class="wf-page" href="../services.html">
+    <h2>3. Services</h2>
+    <div class="url">services.html</div>
+    <div class="mock">
+      <div class="m-nav"><i style="width:40px"></i><i style="width:26px"></i><i style="width:26px"></i><i style="width:26px"></i><i style="width:26px"></i><i style="width:52px"></i></div>
+      <div class="m-hero"><div class="block" style="height:34px"></div><div class="block short"></div></div>
+      <div class="m-list">
+        <div class="block" style="height:34px"></div>
+        <div class="block" style="height:34px"></div>
+        <div class="block" style="height:34px"></div>
+        <div class="block" style="height:34px"></div>
+        <div class="block" style="height:34px"></div>
+        <div class="block" style="height:34px"></div>
+      </div>
+      <div class="m-cards">
+        <div class="block" style="height:38px"></div><div class="block" style="height:38px"></div><div class="block" style="height:38px"></div>
+      </div>
+      <div class="m-list">
+        <div class="block"></div><div class="block"></div><div class="block"></div><div class="block"></div>
+      </div>
+      <div class="m-band"></div>
+      <div class="m-foot"></div>
+    </div>
+    <p class="open">Open prototype →</p>
+  </a>
+
+  <!-- WORK -->
+  <a class="wf-page" href="../work.html">
+    <h2>4. Work</h2>
+    <div class="url">work.html</div>
+    <div class="mock">
+      <div class="m-nav"><i style="width:40px"></i><i style="width:26px"></i><i style="width:26px"></i><i style="width:26px"></i><i style="width:26px"></i><i style="width:52px"></i></div>
+      <div class="m-hero"><div class="block" style="height:34px"></div><div class="block short"></div></div>
+      <div class="m-row" style="padding:8px;gap:6px"><div class="block" style="height:18px;width:60px"></div><div class="block" style="height:18px;width:80px"></div><div class="block" style="height:18px;width:80px"></div></div>
+      <div class="m-cards">
+        <div class="block" style="height:64px"></div><div class="block" style="height:64px"></div><div class="block" style="height:64px"></div>
+        <div class="block" style="height:64px"></div><div class="block" style="height:64px"></div><div class="block" style="height:64px"></div>
+      </div>
+      <div class="m-band"></div>
+      <div class="m-foot"></div>
+    </div>
+    <p class="open">Open prototype →</p>
+  </a>
+
+  <!-- CONTACT -->
+  <a class="wf-page" href="../contact.html">
+    <h2>5. Contact</h2>
+    <div class="url">contact.html</div>
+    <div class="mock">
+      <div class="m-nav"><i style="width:40px"></i><i style="width:26px"></i><i style="width:26px"></i><i style="width:26px"></i><i style="width:26px"></i><i style="width:52px"></i></div>
+      <div class="m-hero"><div class="block" style="height:34px"></div><div class="block short"></div></div>
+      <div class="m-split">
+        <div class="block" style="height:150px"></div>
+        <div>
+          <div class="block" style="height:60px;margin-bottom:8px"></div>
+          <div class="block" style="height:82px"></div>
+        </div>
+      </div>
+      <div class="m-foot"></div>
+    </div>
+    <p class="open">Open prototype →</p>
+  </a>
+
+</div>
+
+<p class="note">Wireframe purpose: validate page structure and navigation before visual polish. Review flow: Home → Services → Work → Contact, with About as the credibility page. Changes to structure can be made here first; the prototype pages already reflect this approved structure.</p>
+
+</body>
+</html>
